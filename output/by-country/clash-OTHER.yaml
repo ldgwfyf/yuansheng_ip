@@ -5,22 +5,24 @@ mode: rule
 log-level: info
 proxies:
 - name: 🌐 其他地区 (Other) 01 - xiaohe
-  type: vless
-  server: 104.18.32.47
-  port: 443
-  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
+  type: vmess
+  server: 104.21.91.53
+  port: 8443
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: sinavm2.soft10.ir
+  servername: v2ray1.dozapp.xyz
   network: ws
   ws-opts:
-    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
+    path: /lMnsZUN4/
     headers:
-      Host: sinavm2.soft10.ir
+      Host: v2ray1.dozapp.xyz
 - name: 🌐 其他地区 (Other) 02 - xiaohe
   type: vless
-  server: 172.64.190.13
+  server: 162.159.254.3
   port: 443
   uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
@@ -34,32 +36,32 @@ proxies:
       Host: jp3.yohototo.top
 - name: 🌐 其他地区 (Other) 03 - xiaohe
   type: vless
-  server: 8.47.69.0
+  server: 104.18.32.47
   port: 443
-  uuid: 53580685-9d8b-42ca-9b84-c93765d9b952
+  uuid: 55b3fd10-3658-40a2-8951-ec90932d1d30
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: institutes-creativity-cards-affairs.trycloudflare.com
+  servername: sinavm2.soft10.ir
   network: ws
   ws-opts:
-    path: /vl-53580685
+    path: /SiNAVM-SiNAVM-SiNAVM-SiNAVM
     headers:
-      Host: institutes-creativity-cards-affairs.trycloudflare.com
+      Host: sinavm2.soft10.ir
 - name: 🌐 其他地区 (Other) 04 - xiaohe
   type: vless
-  server: 104.24.225.89
+  server: 104.27.0.1
   port: 443
-  uuid: dbbed131-4ae8-4297-a102-438a2e19b0d9
+  uuid: 4e4f1f70-5e56-4a76-bb9d-db087f4690c4
   udp: true
   tls: true
   skip-cert-verify: true
-  servername: GhzO7q51sn2b5e2I1670V7dmx.paGES.DEv
+  servername: jp3.yohototo.top
   network: ws
   ws-opts:
-    path: /vl/c5R0DRvdSoEZO90UjW3StIJxLpFWZod?ed=2560
+    path: /tyxyws
     headers:
-      Host: ghzo7q51sn2b5e2i1670v7dmx.pages.dev
+      Host: jp3.yohototo.top
 proxy-groups:
 - name: PROXIES
   type: select
